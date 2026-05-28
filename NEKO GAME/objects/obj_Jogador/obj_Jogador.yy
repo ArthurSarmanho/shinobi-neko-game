@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_Jogador",
-    "path":"sprites/spr_Jogador/spr_Jogador.yy",
+    "name":"spr_Jogador_frontal",
+    "path":"sprites/spr_Jogador_frontal/spr_Jogador_frontal.yy",
   },
   "spriteMaskId":null,
   "visible":true,

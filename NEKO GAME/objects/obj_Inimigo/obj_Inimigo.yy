@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_Inimigo",
-    "path":"sprites/spr_Inimigo/spr_Inimigo.yy",
+    "name":"spr_Inimigo_direita",
+    "path":"sprites/spr_Inimigo_direita/spr_Inimigo_direita.yy",
   },
   "spriteMaskId":null,
   "visible":true,
