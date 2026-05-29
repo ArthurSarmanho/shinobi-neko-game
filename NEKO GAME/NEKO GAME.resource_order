@@ -8,7 +8,7 @@
   "ResourceOrderSettings":[
     {"name":"obj_Jogador","order":1,"path":"objects/obj_Jogador/obj_Jogador.yy",},
     {"name":"spr_Inimigo_costa","order":4,"path":"sprites/spr_Inimigo_costa/spr_Inimigo_costa.yy",},
-    {"name":"spr_Inimigo_esquerda","order":5,"path":"sprites/spr_Inimigo_esquerda/spr_Inimigo_esquerda.yy",},
+    {"name":"spr_Inimigo_esquerda","order":6,"path":"sprites/spr_Inimigo_esquerda/spr_Inimigo_esquerda.yy",},
     {"name":"spr_Inimigo_frontal","order":3,"path":"sprites/spr_Inimigo_frontal/spr_Inimigo_frontal.yy",},
     {"name":"spr_Inimigo_parado","order":1,"path":"sprites/spr_Inimigo_parado/spr_Inimigo_parado.yy",},
     {"name":"spr_Jogador_costa","order":2,"path":"sprites/spr_Jogador_costa/spr_Jogador_costa.yy",},

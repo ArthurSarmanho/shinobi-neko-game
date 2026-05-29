@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"spr_Jogador_Parado",
   "bboxMode":0,
-  "bbox_bottom":0,
+  "bbox_bottom":62,
   "bbox_left":0,
-  "bbox_right":0,
+  "bbox_right":60,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,14 +12,14 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"2e4afc80-a5be-4cbf-9ac2-55aa3802de70","name":"2e4afc80-a5be-4cbf-9ac2-55aa3802de70","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ac5925ac-3676-4beb-b6b0-9eff158de28b","name":"ac5925ac-3676-4beb-b6b0-9eff158de28b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":64,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"620c9a69-e8a0-4528-a7a9-fc9bb72256b7","blendMode":0,"displayName":"default","isLocked":false,"name":"620c9a69-e8a0-4528-a7a9-fc9bb72256b7","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"d70763bb-9034-4bf7-a44e-ac761e86a73d","blendMode":0,"displayName":"default","isLocked":false,"name":"d70763bb-9034-4bf7-a44e-ac761e86a73d","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_Jogador_Parado",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2e4afc80-a5be-4cbf-9ac2-55aa3802de70","path":"sprites/spr_Jogador_Parado/spr_Jogador_Parado.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"a8f656a9-a5c1-454a-b86e-d0e0f340b786","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"ac5925ac-3676-4beb-b6b0-9eff158de28b","path":"sprites/spr_Jogador_Parado/spr_Jogador_Parado.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"3ab4a532-727e-4282-80f5-ab0f0f5f4bb0","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
