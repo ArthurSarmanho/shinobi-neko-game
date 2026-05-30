@@ -22,3 +22,18 @@ vsp = move_y * mov_speed;
 // Aplicar movimento
 x += hsp;
 y += vsp;
+
+// Contador de invencibilidade após tomar dano
+if (invencivel > 0)
+{
+    invencivel--;
+}
+
+// Morte do Neko
+if (hp <= 0)
+{
+    instance_destroy();
+	show_message("GAME OVER");
+    game_restart();
+}
+

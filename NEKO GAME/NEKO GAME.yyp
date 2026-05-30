@@ -12,6 +12,7 @@
   "Folders":[
     {"$GMFolder":"","%Name":"Objetos","folderPath":"folders/Objetos.yy","name":"Objetos","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Vida","folderPath":"folders/Sprites/Vida.yy","name":"Vida","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Inimigo","folderPath":"folders/Sprites/Inimigo.yy","name":"Inimigo","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Jogador","folderPath":"folders/Sprites/Jogador.yy","name":"Jogador","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
@@ -20,12 +21,13 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.15",
+    "IDEVersion":"2024.14.4.222",
   },
   "name":"NEKO GAME",
   "resources":[
     {"id":{"name":"obj_Inimigo","path":"objects/obj_Inimigo/obj_Inimigo.yy",},},
     {"id":{"name":"obj_Jogador","path":"objects/obj_Jogador/obj_Jogador.yy",},},
+    {"id":{"name":"obj_vida","path":"objects/obj_vida/obj_vida.yy",},},
     {"id":{"name":"Sala1","path":"rooms/Sala1/Sala1.yy",},},
     {"id":{"name":"spr_Inimigo_costa","path":"sprites/spr_Inimigo_costa/spr_Inimigo_costa.yy",},},
     {"id":{"name":"spr_Inimigo_direita","path":"sprites/spr_Inimigo_direita/spr_Inimigo_direita.yy",},},
@@ -37,6 +39,8 @@
     {"id":{"name":"spr_Jogador_esquerda","path":"sprites/spr_Jogador_esquerda/spr_Jogador_esquerda.yy",},},
     {"id":{"name":"spr_Jogador_frontal","path":"sprites/spr_Jogador_frontal/spr_Jogador_frontal.yy",},},
     {"id":{"name":"spr_Jogador_Parado","path":"sprites/spr_Jogador_Parado/spr_Jogador_Parado.yy",},},
+    {"id":{"name":"spr_vida_vazia","path":"sprites/spr_vida_vazia/spr_vida_vazia.yy",},},
+    {"id":{"name":"spr_vida","path":"sprites/spr_vida/spr_vida.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
