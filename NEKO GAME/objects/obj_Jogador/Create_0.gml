@@ -4,3 +4,9 @@ hp_max = 7;
 
 //Invencibilidade após tomar dano
 invencivel = 0;
+
+// Direção inicial do personagem Neko
+direcao = "down";
+
+//Aqui é a implementação dos ataques do Neko
+atacando = false;
