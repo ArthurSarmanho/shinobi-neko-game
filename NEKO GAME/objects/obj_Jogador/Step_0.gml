@@ -1,6 +1,63 @@
 // Velocidade
 var mov_speed = 4;
 
+// Iniciar ataque
+if ((keyboard_check_pressed(vk_space) || mouse_check_button_pressed(mb_left)) && !atacando)
+{
+    atacando = true;
+    image_index = 0;
+
+    var alvo = noone;
+
+    switch (direcao)
+    {
+        case "down":
+            sprite_index = spr_Jogador_Ataque_frontal;
+            alvo = instance_place(x, y + 32, obj_Inimigo);
+            break;
+
+        case "up":
+            sprite_index = spr_Jogador_Ataque_cima;
+            alvo = instance_place(x, y - 32, obj_Inimigo);
+            break;
+
+        case "right":
+            sprite_index = spr_Jogador_Ataque_direita;
+            alvo = instance_place(x + 32, y, obj_Inimigo);
+            break;
+
+        case "left":
+            sprite_index = spr_Jogador_Ataque_esquerda;
+            alvo = instance_place(x - 32, y, obj_Inimigo);
+            break;
+    }
+
+    if (alvo != noone)
+    {
+        alvo.hp -= 1;
+
+        if (alvo.hp <= 0)
+        {
+            with (alvo)
+            {
+                instance_destroy();
+            }
+        }
+    }
+}
+
+// Enquanto estiver atacando
+if (atacando)
+{
+    if (image_index >= image_number - 1)
+    {
+        atacando = false;
+    }
+
+    exit;
+}
+
+
 // Entrada
 var move_x =
     keyboard_check(vk_right) +
@@ -64,7 +121,7 @@ if (move_x == 0 && move_y == 0)
         sprite_index = spr_Parado_Esquerda;
 
     if (direcao == "left")
-        sprite_index = spr_Parado_Direita
+        sprite_index = spr_Parado_Direita;
 
     if (direcao == "down")
         sprite_index = spr_Parado_Frontal;
@@ -85,7 +142,20 @@ if (invencivel > 0)
 if (hp <= 0)
 {
     instance_destroy();
-	show_message("GAME OVER");
+    show_message("GAME OVER");
     game_restart();
 }
 
+if (!venceu)
+{
+    tempo_sobrevivencia--;
+
+    if (tempo_sobrevivencia <= 0)
+    {
+        venceu = true;
+
+        show_message("VOCÊ VENCEU!");
+
+        game_restart();
+    }
+}

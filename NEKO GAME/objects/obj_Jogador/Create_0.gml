@@ -10,3 +10,6 @@ direcao = "down";
 
 //Aqui é a implementação dos ataques do Neko
 atacando = false;
+
+tempo_sobrevivencia = 20 * room_speed;
+venceu = false;
