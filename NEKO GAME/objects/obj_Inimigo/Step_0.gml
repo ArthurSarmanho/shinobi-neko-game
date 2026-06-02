@@ -1,17 +1,24 @@
-if (x < obj_Jogador.x) {
-    hspeed = 1;
-    sprite_index = spr_Inimigo_direita;
-}
-else if (x > obj_Jogador.x) {
-    hspeed = -1;
-    sprite_index = spr_Inimigo_esquerda;
-}
+var dist = point_distance(x, y, obj_Jogador.x, obj_Jogador.y);
 
-if (y > obj_Jogador.y) {
-    vspeed = -1;
-    sprite_index = spr_Inimigo_costa;
-}
-else if (y < obj_Jogador.y) {
-    vspeed = 1;
-    sprite_index = spr_Inimigo_frontal;
+if (dist > 0)
+{
+    var dir = point_direction(x, y, obj_Jogador.x, obj_Jogador.y);
+
+    speed = 1.5;
+    direction = dir;
+
+    if (abs(cos(dir * pi / 180)) > abs(sin(dir * pi / 180)))
+    {
+        if (cos(dir * pi / 180) > 0)
+            sprite_index = spr_Inimigo_direita;
+        else
+            sprite_index = spr_Inimigo_esquerda;
+    }
+    else
+    {
+        if (sin(dir * pi / 180) > 0)
+            sprite_index = spr_Inimigo_costa;
+        else
+            sprite_index = spr_Inimigo_frontal;
+    }
 }
