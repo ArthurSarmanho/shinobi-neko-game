@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"som_click",
+  "%Name":"som_click_sfx",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -12,7 +12,7 @@
   "conversionMode":0,
   "duration":3.9444897,
   "exportDir":"",
-  "name":"som_click",
+  "name":"som_click_sfx",
   "parent":{
     "name":"NEKO GAME",
     "path":"NEKO GAME.yyp",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"som_click.mp3",
+  "soundFile":"som_click_sfx.mp3",
   "volume":1.0,
 }
