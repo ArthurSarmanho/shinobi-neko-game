@@ -33,17 +33,12 @@ if ((keyboard_check_pressed(vk_space) || mouse_check_button_pressed(mb_left)) &&
     }
 
     if (alvo != noone)
-    {
-        alvo.hp -= 1;
-
-        if (alvo.hp <= 0)
         {
             with (alvo)
             {
                 instance_destroy();
             }
         }
-    }
 }
 
 // Enquanto estiver atacando

@@ -10,30 +10,48 @@ if (atacando)
     exit;
 }
 
+var jogador = instance_find(obj_Jogador, 0);
 
-
-var dist = point_distance(x, y, obj_Jogador.x, obj_Jogador.y);
-
-if (dist > 0)
+if (jogador != noone)
 {
-    var dir = point_direction(x, y, obj_Jogador.x, obj_Jogador.y);
+    var alvo_x = jogador.x + offset_x;
+    var alvo_y = jogador.y + offset_y;
 
-    speed = 2.5;
-    direction = dir;
+    var dist = point_distance(x, y, alvo_x, alvo_y);
 
-    if (abs(cos(dir * pi / 180)) > abs(sin(dir * pi / 180)))
+    if (dist > 8)
     {
-        if (cos(dir * pi / 180) > 0)
-            sprite_index = spr_Inimigo_direita;
+        var dir = point_direction(x, y, alvo_x, alvo_y);
+
+        var hsp = lengthdir_x(move_speed, dir);
+        var vsp = lengthdir_y(move_speed, dir);
+
+        // Movimento com colisão
+        if (!place_meeting(x + hsp, y, obj_colisao))
+        {
+            x += hsp;
+        }
+
+        if (!place_meeting(x, y + vsp, obj_colisao))
+        {
+            y += vsp;
+        }
+
+        // Troca de sprite conforme direção
+        if (abs(hsp) > abs(vsp))
+        {
+            if (hsp > 0)
+                sprite_index = spr_Inimigo_direita;
+            else
+                sprite_index = spr_Inimigo_esquerda;
+        }
         else
-            sprite_index = spr_Inimigo_esquerda;
-    }
-    else
-    {
-        if (sin(dir * pi / 180) > 0)
-            sprite_index = spr_Inimigo_costa;
-        else
-            sprite_index = spr_Inimigo_frontal;
+        {
+            if (vsp > 0)
+                sprite_index = spr_Inimigo_costa;
+            else
+                sprite_index = spr_Inimigo_frontal;
+        }
     }
 }
 

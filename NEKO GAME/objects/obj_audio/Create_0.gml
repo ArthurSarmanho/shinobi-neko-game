@@ -1,0 +1,1 @@
+audio_play_sound(som_musica_fundo, 0, true);
