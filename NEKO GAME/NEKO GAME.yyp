@@ -24,10 +24,11 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.15",
+    "IDEVersion":"2024.14.4.222",
   },
   "name":"NEKO GAME",
   "resources":[
+    {"id":{"name":"obj_colisao","path":"objects/obj_colisao/obj_colisao.yy",},},
     {"id":{"name":"obj_Inimigo","path":"objects/obj_Inimigo/obj_Inimigo.yy",},},
     {"id":{"name":"obj_Jogador","path":"objects/obj_Jogador/obj_Jogador.yy",},},
     {"id":{"name":"obj_Mapa","path":"objects/obj_Mapa/obj_Mapa.yy",},},
@@ -37,6 +38,7 @@
     {"id":{"name":"spr_ataque_rato_direita","path":"sprites/spr_ataque_rato_direita/spr_ataque_rato_direita.yy",},},
     {"id":{"name":"spr_ataque_rato_esquerda","path":"sprites/spr_ataque_rato_esquerda/spr_ataque_rato_esquerda.yy",},},
     {"id":{"name":"spr_ataque_rato_frontal","path":"sprites/spr_ataque_rato_frontal/spr_ataque_rato_frontal.yy",},},
+    {"id":{"name":"spr_colisao","path":"sprites/spr_colisao/spr_colisao.yy",},},
     {"id":{"name":"spr_Inimigo_costa","path":"sprites/spr_Inimigo_costa/spr_Inimigo_costa.yy",},},
     {"id":{"name":"spr_Inimigo_direita","path":"sprites/spr_Inimigo_direita/spr_Inimigo_direita.yy",},},
     {"id":{"name":"spr_Inimigo_esquerda","path":"sprites/spr_Inimigo_esquerda/spr_Inimigo_esquerda.yy",},},

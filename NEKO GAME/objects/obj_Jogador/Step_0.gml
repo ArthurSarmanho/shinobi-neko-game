@@ -86,8 +86,16 @@ hsp = move_x * mov_speed;
 vsp = move_y * mov_speed;
 
 // Aplicar movimento
-x += hsp;
-y += vsp;
+// Aplicar movimento com colisão
+if (!place_meeting(x + hsp, y, obj_colisao))
+{
+    x += hsp;
+}
+
+if (!place_meeting(x, y + vsp, obj_colisao))
+{
+    y += vsp;
+}
 
 // Troca a sprite conforme a direção
 
