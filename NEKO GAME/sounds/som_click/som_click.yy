@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"som_click",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":3.9444897,
+  "exportDir":"",
+  "name":"som_click",
+  "parent":{
+    "name":"NEKO GAME",
+    "path":"NEKO GAME.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"som_click.mp3",
+  "volume":1.0,
+}
