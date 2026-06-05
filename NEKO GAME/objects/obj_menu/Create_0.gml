@@ -1,4 +1,4 @@
-// Lista de opções do menu principal
+// Lista de opções do menu principal 
 opcoes = ["Iniciar Partida", "Configurações", "Créditos", "Sair"];
 
 // Estados possíveis: "principal", "configuracoes", "creditos"
@@ -32,14 +32,14 @@ var monitor_largura = display_get_width();
 // 2. Pega a altura total e desconta 70 pixels (espaço para a barra de tarefas inferior e a barra superior)
 var monitor_altura_util = display_get_height() - 70;
 
-// 3. Define o tamanho da janela usando a altura corrigida
-window_set_size(monitor_largura, monitor_altura_util);
+// 3. Mantém a resolução padrão do projeto para evitar distorções
+// window_set_size(monitor_largura, monitor_altura_util);
 
-// 4. Reposiciona a janela um pouquinho para baixo do topo, para dar espaço para a barra aparecer
-window_set_position(0, 35);
+// 4. Não altera a posição da janela
+// window_set_position(0, 35);
 
-// 5. Ajusta a área interna do jogo para renderizar sem distorcer na nova altura util
-surface_resize(application_surface, monitor_largura, monitor_altura_util);
+// 5. Não redimensiona a application_surface para evitar que o jogo fique achatado
+// surface_resize(application_surface, monitor_largura, monitor_altura_util);
 
 
 // 1. Esconde a seta padrão do Windows
@@ -58,3 +58,4 @@ creditos_y_rolagem = 900;
 
 // Inicia a música de fundo com prioridade 10 e em LOOP (true)
 audio_play_sound(som_musica_fundo, 10, true);
+

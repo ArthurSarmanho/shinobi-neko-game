@@ -33,11 +33,20 @@ if (tela_atual == "principal") {
                 audio_play_sound(som_click_sfx, 1, false); // <--- TOCA SOM DO CLIQUE!
                 switch(opcao_selecionada) {
                      case 0:
-                        // Iniciar Partida
-                        if (room_exists(Sala1)) {
-                            room_goto(Sala1);
-                        }
-                        break;
+    // Iniciar Partida
+
+    // Tamanho da janela do jogo
+    window_set_size(1280, 720);
+
+    // Centraliza na tela
+    window_center();
+
+    if (room_exists(Sala1))
+    {
+        room_goto(Sala1);
+    }
+
+    break;
                         
                     case 1:
                         // Muda para a Tela de Configurações

@@ -215,8 +215,8 @@
   "maintainGms1Font":false,
   "name":"fnt_menu",
   "parent":{
-    "name":"gameShinobi_Neko",
-    "path":"gameShinobi_Neko.yyp",
+    "name":"NEKO GAME",
+    "path":"NEKO GAME.yyp",
   },
   "pointRounding":0,
   "ranges":[

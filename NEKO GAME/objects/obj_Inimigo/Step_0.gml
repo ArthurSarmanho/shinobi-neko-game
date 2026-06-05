@@ -48,9 +48,9 @@ if (jogador != noone)
         else
         {
             if (vsp > 0)
-                sprite_index = spr_Inimigo_costa;
-            else
                 sprite_index = spr_Inimigo_frontal;
+            else
+                sprite_index = spr_Inimigo_costa;
         }
     }
 }
